@@ -324,7 +324,6 @@ issues link both fail.
 | --- | --- |
 | `npm run dev` | Start the dev server at `localhost:4321` |
 | `npm run dev:open` | Same, and open a browser |
-| `npm run dev:host` | Same, exposed on the local network |
 | `npm run build` | Build the static site to `dist/` |
 | `npm run preview` | Serve the built `dist/` locally |
 | `npm test` | Run the full test suite |
