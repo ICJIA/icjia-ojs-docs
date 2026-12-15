@@ -12,7 +12,6 @@
     "dev": "astro dev",
     "start": "astro dev",
     "dev:open": "astro dev --open",
-    "dev:host": "astro dev --host",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
